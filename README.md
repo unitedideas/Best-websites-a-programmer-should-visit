@@ -939,6 +939,7 @@ When learning CS, there are some useful sites you must know to get always inform
 </div>
 
 ## 💼 Jobs
+- [AI Dev Jobs](https://aidevboard.com) : Free AI and machine learning job board with 7,600+ jobs from 480+ companies. Offers a free REST API and MCP server for programmatic access.
 - [Wellfound](https://wellfound.com/) : Wellfound (formerly known as Angellist) is a 
     website for startups, angel investors, and job-seekers 
     looking to work at startups. 
